@@ -7,51 +7,8 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:31:29 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 14:31:29 +0000</pubDate>
-    <item>
-      <title>Doing Business in Japan</title>
-      <link>https://www.grantthornton.jp/insight/doing-business-in-japan/20261009/</link>
-      <description>【INVESTING IN JAPAN】
-日本での事業展開に関心をお持ちの皆さまに向けた英文ガイド「Doing Business in Japan」。事業形態、会計・税務、社会保険、雇用に関する制度などの基礎情報を解説。</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/doing-business-in-japan/20261009/</guid>
-      <category>INVESTING IN JAPAN</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/contentassets/e5009b33b6b74184b5b70ce4973702af/glass-buildings-upshot-589x658.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>インボイス経過措置の見直しと2026年10月からの実務対応</title>
-      <link>https://www.grantthornton.jp/insight/newsletter/accounting/202610/</link>
-      <description>【今月の経理情報】
-適格請求書発行事業者以外の事業者からの課税仕入れに適用される経過措置について、2026年10月1日から仕入税額の控除割合が80％から70％に引き下げられました。本稿では、今回の引き下げに伴う実務上の留意点について整理します。</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/accounting/202610/</guid>
-      <category>今月の経理情報</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_adobestock_308985886.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>資産管理会社を買収する場合の欠損等法人の規定に関する留意点</title>
-      <link>https://www.grantthornton.jp/insight/newsletter/advisory/ma-tax/202610/</link>
-      <description>【ADVISORY INSIGHTS M&amp;A税務】
-繰越欠損金は将来の課税所得を減らし税負担を圧縮できるため、M&amp;Aの企業価値評価やストラクチャー設計において重要な意味を持ちます。しかし、欠損金取得目的の租税回避を防ぐため、法人税法57条の2により「欠損等法人の欠損金の繰越しの不適用」規定が設けられています。本稿ではこの基本概要に加え、買収対象グループに資産管理会社が含まれる場合の実務上の留意点と具体的対処法を事例とともに解説します。</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/advisory/ma-tax/202610/</guid>
-      <category>ADVISORY INSIGHTS M&amp;A税務</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_businessteam_adobestock_381681511.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国税務速報　2026年10月</title>
-      <link>https://www.grantthornton.jp/insight/newsletter/chinanews/202610/</link>
-      <description>【中国税務速報】
-商務部・国家統計局・国家外貨管理局「2025年度中国対外直接投資統計公報」を共同発表
-財政部・税務総局公告2026年第28号「国内企業による自然人に対する増値税源泉徴収管理弁法」の公布
-国家税務総局公告2026年第19号「国内企業による個人に対する増値税源泉徴収に係る申告事項」
-国家税務総局公告2026年第20号「全国税務行政処分裁量基準（2026年版）」の公布</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/chinanews/202610/</guid>
-      <category>中国税務速報</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_shutterstock_2064771167.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 23:03:28 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 23:03:28 +0000</pubDate>
     <item>
       <title>AI導入を「成果」につなげる5つの領域と5つのステップ</title>
       <link>https://www.grantthornton.jp/insight/newsletter/ceo-mr/202610/</link>
@@ -176,6 +133,46 @@ On September 15, 2026, a proposed revision to the consumption tax system was ann
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>研究開発税制における海外試験研究費の制限</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/international/202612/</link>
+      <description>【国際税務ニュースレター】
+企業のグローバル化に伴い、人材の確保や現地市場への適応を目的として、海外の大学・研究機関や海外子会社に研究開発（R&amp;D）を委託するケースが増えています。令和8年度税制改正では、国内の研究開発投資の拡大と研究開発体制の強化を後押しする観点から、海外委託研究費に対する税額控除の制限が導入されました。本稿では、海外委託研究費の税額控除制限の実務上のポイントと、多国籍企業におけるグループ内のR&amp;D体制・移転価格への影響について解説します。</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/international/202612/</guid>
+      <category>国際税務ニュースレター</category>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/small-shutterstock_1884612529_54866_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>International Tax Reporting Requirements in Japan: Transfer Pricing and Pillar Two</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/tax-bulletin/202612/</link>
+      <description>【JAPAN TAX BULLETIN】
+Practical guide to Japan’s Transfer Pricing (Action 13) and Pillar Two (GIR/QDMTT) reporting rules, thresholds, and deadlines for foreign MNEs.</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/tax-bulletin/202612/</guid>
+      <category>JAPAN TAX BULLETIN</category>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_adobestock_164655904.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>激動する中東情勢を見る視点</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/ex/202611/</link>
+      <description>【太陽グラントソントンエグゼクティブ・ニュース】
+今年（2026年）2月、米国とイスラエルによるイラン攻撃以来、原油価格の高騰がトランプ共和党の中間選挙敗北をもたらすなど、中東情勢は世界の安定に懸念を投げかけています。今月号では、中東をめぐる危機について、上村司・中東担当政府代表にご解説いただきます。</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/ex/202611/</guid>
+      <category>太陽グラントソントンエグゼクティブ・ニュース</category>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/contentassets/ced135af67b643ac89c5f6bb42e35b0d/589658_adobestock_2639551.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>租税回避スキームの公表事例と問われる税務ガバナンス</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/ceo-mr/202612/</link>
+      <description>【マネジメントのための経営財務情報『拝啓社長殿』】
+2026年秋の政府税制調査会で、財務省・国税庁は、租税回避スキームを販売する指南役（プロモーター）の事例を公表しました。その中には、経済実態を伴わない税務上の損失を作り出すスキームを数十法人に販売した例も含まれています。本稿では、公表資料で明らかになった事実と現行法上の否認リスクを踏まえ、経営者に求められる税務ガバナンスを解説します。</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/ceo-mr/202612/</guid>
+      <category>マネジメントのための経営財務情報『拝啓社長殿』</category>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/contentassets/d00182d70a0d406794e23b1291e1ae58/medium-shutterstock_1919479694_54871_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>自己株式取得を活用した「事前配当＋株式譲渡スキーム」 の留意点</title>
       <link>https://www.grantthornton.jp/insight/newsletter/advisory/ma-tax/202511/</link>
       <description>【ADVISORY INSIGHTS M&amp;A税務】
@@ -212,34 +209,34 @@ On September 15, 2026, a proposed revision to the consumption tax system was ann
       <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>令和8年度税制改正：外国子会社合算税制改正の要点</title>
-      <link>https://www.grantthornton.jp/insight/newsletter/international/202611/</link>
+      <title>研究開発税制における海外試験研究費の制限</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/international/202612/</link>
       <description>【国際税務ニュースレター】
-令和8年度税制改正では、外国子会社合算税制が見直されました。海外子会社の清算時に過剰課税を防ぐ清算特例の創設や、期末総資産ゼロ時のペーパー・カンパニー特例の判定不要化など実務負担を軽減する一方、意図的な租税回避を防ぐため累進税率の特例が厳格化され、2026年4月以後開始年度から適用されます。</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/international/202611/</guid>
+企業のグローバル化に伴い、人材の確保や現地市場への適応を目的として、海外の大学・研究機関や海外子会社に研究開発（R&amp;D）を委託するケースが増えています。令和8年度税制改正では、国内の研究開発投資の拡大と研究開発体制の強化を後押しする観点から、海外委託研究費に対する税額控除の制限が導入されました。本稿では、海外委託研究費の税額控除制限の実務上のポイントと、多国籍企業におけるグループ内のR&amp;D体制・移転価格への影響について解説します。</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/international/202612/</guid>
       <category>国際税務ニュースレター</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_adobestock_213429649.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/small-shutterstock_1884612529_54866_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>飲食料品消費税率引下げについて</title>
-      <link>https://www.grantthornton.jp/insight/newsletter/accounting/202612/</link>
-      <description>【今月の経理情報】
-2027年4月1日から2029年3月31日までの2年間、飲食料品の消費税率を1％への引下げる法案が提出されています。本稿では、適用税率と対象の範囲、税務上の留意点についてまとめます。</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/accounting/202612/</guid>
-      <category>今月の経理情報</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_adobestock_1976838814.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>激動する中東情勢を見る視点</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/ex/202611/</link>
+      <description>【太陽グラントソントンエグゼクティブ・ニュース】
+今年（2026年）2月、米国とイスラエルによるイラン攻撃以来、原油価格の高騰がトランプ共和党の中間選挙敗北をもたらすなど、中東情勢は世界の安定に懸念を投げかけています。今月号では、中東をめぐる危機について、上村司・中東担当政府代表にご解説いただきます。</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/ex/202611/</guid>
+      <category>太陽グラントソントンエグゼクティブ・ニュース</category>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/contentassets/ced135af67b643ac89c5f6bb42e35b0d/589658_adobestock_2639551.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>人事労務リスク管理体制の確立 ～HRガバナンスの第一歩～</title>
-      <link>https://www.grantthornton.jp/insight/newsletter/hr_advisory/202612/</link>
-      <description>【人事労務アドバイザリー】
-厚生労働省が発表した「時間外労働等に係る相談・支援及び監督指導の見直し」は、2026年9月1日から運用が始まりました。長時間労働への対応では、労働時間の確認に加え、健康確保措置が現場で実際に機能しているかが重点的に問われます。この視点は人事労務リスク全般に共通します。本稿では、HRガバナンスの土台となる人事労務リスク管理体制の構築に向け、定期点検・優先順位づけ・組織体制の3つの観点から進め方を整理します。</description>
-      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/hr_advisory/202612/</guid>
-      <category>人事労務アドバイザリー</category>
-      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/globalassets/1.-member-firms/japan-2/medias/image/464422_ilustration/464422_shutterstock_2229208443.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>租税回避スキームの公表事例と問われる税務ガバナンス</title>
+      <link>https://www.grantthornton.jp/insight/newsletter/ceo-mr/202612/</link>
+      <description>【マネジメントのための経営財務情報『拝啓社長殿』】
+2026年秋の政府税制調査会で、財務省・国税庁は、租税回避スキームを販売する指南役（プロモーター）の事例を公表しました。その中には、経済実態を伴わない税務上の損失を作り出すスキームを数十法人に販売した例も含まれています。本稿では、公表資料で明らかになった事実と現行法上の否認リスクを踏まえ、経営者に求められる税務ガバナンスを解説します。</description>
+      <guid isPermaLink="true">https://www.grantthornton.jp/insight/newsletter/ceo-mr/202612/</guid>
+      <category>マネジメントのための経営財務情報『拝啓社長殿』</category>
+      <enclosure url="https://www.grantthornton.jp/cdn-cgi/image/format=auto/contentassets/d00182d70a0d406794e23b1291e1ae58/medium-shutterstock_1919479694_54871_0.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
